@@ -6,7 +6,7 @@
   },
   "dependencies": {
     "@lego/pulumi-link-mobility-provider": "^1.0.5",
-    "@pulumi/pulumi": "^3.270.0",
+    "@pulumi/pulumi": "^3.279.0",
     "dotenv": "^18.0.8"
   },
   "overrides": {
